@@ -3,7 +3,7 @@ type: dreaming-queue
 ---
 # Dreaming queue
 
-Inputs for the next memory dream. When the owner says "save to memory", add one entry here. Only a dream ([[AI/Skills/memory-dreaming/SKILL|memory-dreaming]]) changes `AI/Memory/`.
+Inputs for the next memory dream. Use this queue when helpful; agents may also update compact AI memory directly. Run a [[AI/Skills/memory-dreaming/SKILL|memory dream]] when requested.
 
 ## How to add an entry
 

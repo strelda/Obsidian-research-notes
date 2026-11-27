@@ -38,3 +38,15 @@ AI/Dreaming/Runs/*
 # AI memory topics
 AI/Memory/Topics/*
 !AI/Memory/Topics/.gitkeep
+
+# Live AI memory and queue: examples only in this public repository
+AI/Dreaming/Queue.md
+AI/Memory/Index.md
+
+# Local plugin state, bookmarks, credentials and secrets
+.obsidian/bookmarks.json
+.obsidian/plugins/*/data.json
+.env
+.env.*
+*.pem
+*.key

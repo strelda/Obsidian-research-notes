@@ -16,6 +16,7 @@
     "cssclasses": "multitext",
     "tags": "tags",
     "links": "multitext",
-    "people": "multitext"
+    "people": "multitext",
+    "progress": "multitext"
   }
 }
